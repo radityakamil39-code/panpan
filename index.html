@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil Revan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #2193b0, #6dd5ed);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background-color: white;
+            padding: 30px;
+            width: 400px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            color: #2193b0;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            background-color: #2193b0;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #176b87;
+        }
+
+        footer {
+            margin-top: 15px;
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Halo, Saya Revan 👋</h1>
+        <p>
+            Perkenalkan, nama saya <b>Revan</b>.  
+            Saya adalah siswa dari <b>SMAN 5 Cimahi</b>.  
+            Saya memiliki semangat belajar yang tinggi dan tertarik pada bidang teknologi serta olahraga.
+        </p>
+
+        <p>
+            Saya ingin terus berkembang dan meraih prestasi di sekolah maupun di luar sekolah.
+        </p>
+
+        <button class="btn" onclick="sapa()">Sapa Revan</button>
+
+        <footer>
+            &copy; 2026 Revan | SMAN 5 Cimahi
+        </footer>
+    </div>
+
+<script>
+    function sapa() {
+        alert("Halo! Terima kasih sudah mengunjungi profil Revan 😊");
+    }
+</script>
+
+</body>
+</html>
